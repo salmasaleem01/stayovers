@@ -4,7 +4,7 @@ Interactive HTML corporate presentation for Stayovers — corporate retreats, to
 
 ## View locally
 
-Open `stayovers_corporate_deck.html` in a browser (Chrome recommended).
+Open `index.html` in a browser (Chrome recommended), or visit the deployed GitHub Pages site.
 
 ## Contact
 
